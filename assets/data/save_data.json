@@ -1,0 +1,15 @@
+{
+    "school_setting": "High School",
+    "playlist_name": "Data and AI Spring 2025",
+    "blacklisted_songs": [
+        "drop it like it's hot"
+    ],
+    "blacklisted_artists": [],
+    "blacklisted_words": [],
+    "whitelisted_songs": [
+        "xtal",
+        "this night has opened my eyes",
+        "This night has opened my eyes",
+        "Overdose Delusion"
+    ]
+}
